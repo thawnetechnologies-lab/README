@@ -1,0 +1,42 @@
+THAWNE BROWSER - Integrated Web Browser
+========================================
+
+Description:
+------------
+Thawne Browser is a fully integrated web browser developed in Python
+with PyQt5 and QtWebEngine. It requires no external browsers; everything works within the application.
+
+Features:
+----------------
+✓ Built-in Chromium engine
+✓ Multi-tab browsing
+✓ Full history
+✓ Smart address bar
+✓ Modern and professional interface
+✓ Completely offline
+
+Installation:
+------------
+1. Run the ThawneBrowser_Setup.exe installer
+2. Follow the instructions in the installation wizard
+3. The browser will be installed in Program Files
+
+System Requirements:
+-----------------------
+- Windows 7 or later (64-bit recommended)
+- 4 GB RAM minimum
+- 500 MB of disk space
+- Internet connection for browsing
+
+Uninstallation:
+---------------
+- Go to Control Panel > Programs and Features
+- Select "Thawne Browser" and click Uninstall
+- Or use the link in the Start menu
+
+Support:
+--------
+For problems or suggestions, contact the developer.
+
+Version: 3.0
+© 2025 Thawne Technologies Lab.
